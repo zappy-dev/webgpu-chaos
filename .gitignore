@@ -1,0 +1,8 @@
+# Dependency directories
+node_modules/
+
+# Next.js build-time generated files for static exports
+out/
+
+# Next.js build output
+.next/
